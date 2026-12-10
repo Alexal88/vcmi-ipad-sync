@@ -1,0 +1,9 @@
+{
+  "device_udid": "REPLACE_WITH_YOUR_40_HEX_DEVICE_IDENTIFIER",
+  "app_bundle_id": "REPLACE_WITH_YOUR_VCMI_APP_BUNDLE_IDENTIFIER",
+  "device_product_type": "REPLACE_WITH_YOUR_DEVICE_PRODUCT_TYPE",
+  "expected_app_version": "REPLACE_WITH_VERSION_SHOWN_BY_VCMI_ON_IPAD",
+  "mac_data_root": "/absolute/path/to/disposable-vcmi-test-profile",
+  "state_root": "/absolute/path/to/private-vcmi-ipad-sync-state",
+  "transport": "automatic"
+}

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vcmi-ipad-sync"
+version = "0.1.0"
+description = "Manual, explicitly configured VCMI save and data sync over paired Apple USB/Network transport"
+requires-python = ">=3.11"
+dependencies = ["pymobiledevice3==9.15.1", "construct-typing==0.7.0"]
+
+[tool.setuptools.packages.find]
+include = ["vcmi_usb_sync*"]
